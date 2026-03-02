@@ -19,6 +19,16 @@ This project focuses on identifying patterns in user engagement, subscription ty
     Heavy_Watcher flag → top 25% of users by watch time
 
 
+## Detailed Findings
+
+Based on our analysis of 25,000 users, here are the specific insights uncovered:
+
+- **Overall Engagement:** The average watch time per user is **~500 hours**, with the top 25% of users (Heavy Watchers) significantly driving platform activity.
+- **Top Markets by Revenue:** The **Premium subscription in Germany** generates the highest total revenue (17,540), followed closely by Brazil (17,160) and the USA (17,020).
+- **Content Preferences:** The most popular genres by user count are **Horror, Documentary, and Action**, followed closely by Romance and Comedy.
+- **Retention Rates:** User retention drops significantly over time. Only **8.6%** of users were active in the last 30 days, **16.8%** in the last 60 days, and **25.2%** in the last 90 days, indicating a severe churn risk.
+- **User Segments:** Our clustering model identified four distinct user segments, including high-engagement younger users (averaging ~774 hours watch time, 43 years old) and older users with moderate engagement but high recency.
+
 ## Key Insights & Recommendations
 
 Our analysis revealed that Romance and Drama dominate overall watch time, while Comedy is emerging as a promising growth lever for specific audience groups. To capitalize on this, the platform should invest in expanding Comedy and Documentary content, as they perform close to the top genres and could drive overall watch time higher.

@@ -19,29 +19,33 @@ This project focuses on identifying patterns in user engagement, subscription ty
     Heavy_Watcher flag → top 25% of users by watch time
 
 
-## Detailed Findings
-
-Based on our analysis of 25,000 users, here are the specific insights uncovered:
-
-- **Overall Engagement:** The average watch time per user is **~500 hours**, with the top 25% of users (Heavy Watchers) significantly driving platform activity.
-- **Top Markets by Revenue:** The **Premium subscription in Germany** generates the highest total revenue (17,540), followed closely by Brazil (17,160) and the USA (17,020).
-- **Content Preferences:** The most popular genres by user count are **Horror, Documentary, and Action**, followed closely by Romance and Comedy.
-- **Retention Rates:** User retention drops significantly over time. Only **8.6%** of users were active in the last 30 days, **16.8%** in the last 60 days, and **25.2%** in the last 90 days, indicating a severe churn risk.
-- **User Segments:** Our clustering model identified four distinct user segments, including high-engagement younger users (averaging ~774 hours watch time, 43 years old) and older users with moderate engagement but high recency.
-
 ## Key Insights & Recommendations
 
-Our analysis revealed that Romance and Drama dominate overall watch time, while Comedy is emerging as a promising growth lever for specific audience groups. To capitalize on this, the platform should invest in expanding Comedy and Documentary content, as they perform close to the top genres and could drive overall watch time higher.
+Based on our analysis of 25,000 users, here are the specific insights uncovered along with actionable business recommendations:
 
-<img width="641" height="442" alt="Screenshot 2025-09-22 at 4 36 09 PM" src="https://github.com/user-attachments/assets/9c6d1aa7-2a5f-47e6-9816-5ca16d50d092" />
-
-
-We also found that a significant share of users have not logged in for 15+ days, indicating potential churn risk. This segment represents a clear opportunity for reactivation. Personalized re-engagement campaigns—such as tailored emails, push notifications, or targeted ads that highlight trending shows in users’ preferred genres can help bring these customers back.
+### 1. Retention is a Severe Churn Risk
+- **Insight:** User retention drops significantly over time. Only **8.6%** of users were active in the last 30 days, **16.8%** in the last 60 days, and **25.2%** in the last 90 days. A large share of users have not logged in for 15+ days.
+- **Recommendation:** Implement aggressive, personalized re-engagement campaigns (e.g., targeted emails, push notifications, or discounted offers) emphasizing trending shows in these users' preferred genres to reactivate dormant accounts before they cancel.
 
 <img width="437" height="283" alt="Screenshot 2025-09-22 at 4 36 38 PM" src="https://github.com/user-attachments/assets/4998c185-06e3-4c62-b077-6928e1eaeac6" />
 
-In terms of demographics, senior citizens (65+) make up the largest share of the audience, while user numbers remain steady across the 25–54 group. However, teen users (<17) are the least active on the platform. Introducing more youth-oriented content, such as trending series, gamified features, or exclusive releases for this demographic, could strengthen retention and broaden the platform’s customer
-base.
+### 2. High Value in Premium Tiers and Specific Regions
+- **Insight:** The **Premium subscription in Germany** generates the highest total revenue (17,540), followed closely by Brazil (17,160) and the USA (17,020).
+- **Recommendation:** Increase marketing spend and localize content heavily in Germany, Brazil, and the USA to acquire more Premium users. Consider bundling perks to incentivize Basic/Standard users in these regions to upgrade.
+
+### 3. Engagement is Driven by a Core Group
+- **Insight:** The average watch time per user is **~500 hours**, but the top 25% of users (Heavy Watchers) significantly drive platform activity.
+- **Recommendation:** Introduce loyalty and reward programs specifically tailored to these Heavy Watchers to maintain their high engagement and turn them into brand advocates.
+
+### 4. Content Acquisition Must Follow Demand
+- **Insight:** The most popular genres by user count are **Horror, Documentary, and Action**. However, Romance and Drama dominate overall watch time, and Comedy is emerging as a promising growth lever.
+- **Recommendation:** The platform should aggressively invest in acquiring and producing high-quality Comedy, Documentary, and Horror content. Balancing acquisitions between high-user-count genres (Horror) and high-watch-time genres (Romance/Drama) will maximize overall engagement.
+
+<img width="641" height="442" alt="Screenshot 2025-09-22 at 4 36 09 PM" src="https://github.com/user-attachments/assets/9c6d1aa7-2a5f-47e6-9816-5ca16d50d092" />
+
+### 5. Demographic Opportunities Exist in Youth
+- **Insight:** Senior citizens (65+) make up the largest share of the audience. A clustering model identified a highly engaged younger segment (averaging ~774 hours watch time, ~43 years old). However, teen users (<17) are the least active on the platform.
+- **Recommendation:** While the core audience is older, introducing more youth-oriented content—such as trending young adult series, gamified interactive features, or exclusive social-first releases—can capture the under-17 demographic and broaden the long-term customer base.
 
 <img width="473" height="351" alt="Screenshot 2025-09-22 at 4 35 39 PM" src="https://github.com/user-attachments/assets/b9ac1db5-5d54-4115-a807-db445e491edd" />
 
